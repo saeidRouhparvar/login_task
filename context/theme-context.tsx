@@ -1,6 +1,6 @@
 "use client";
 
-import { createContext, useContext, useEffect, useState,ReactNode } from "react";
+import { createContext, useContext, useEffect, ReactNode, useState } from "react";
 
 type Theme = "light" | "dark";
 
@@ -12,21 +12,23 @@ interface ThemeContextProps {
 const ThemeContext = createContext<ThemeContextProps | undefined>(undefined);
 
 export const ThemeProvider = ({ children }: { children: ReactNode }) => {
-  const [theme, setTheme] = useState<Theme>("light");
+  const [theme, setTheme] = useState<Theme>(() => {
+    if (typeof window === "undefined") return "light";
 
-  // Load from localStorage
+    const saved = localStorage.getItem("theme") as Theme | null;
+    return saved && (saved === "light" || saved === "dark") ? saved : "light";
+  });
+
   useEffect(() => {
-    const saved = (localStorage.getItem("theme") as Theme) || "light";
-    setTheme(saved);
-    document.documentElement.classList.toggle("dark", saved === "dark");
-  }, []);
+    document.documentElement.classList.toggle("dark", theme === "dark");
+  }, [theme]);
 
   const toggleTheme = () => {
-    const newTheme: Theme = theme === "light" ? "dark" : "light";
-    setTheme(newTheme);
-    localStorage.setItem("theme", newTheme);
-
-    document.documentElement.classList.toggle("dark", newTheme === "dark");
+    setTheme((prev) => {
+      const newTheme = prev === "light" ? "dark" : "light";
+      localStorage.setItem("theme", newTheme);
+      return newTheme;
+    });
   };
 
   return (
@@ -36,11 +38,10 @@ export const ThemeProvider = ({ children }: { children: ReactNode }) => {
   );
 };
 
-// Custom hook
 export const useTheme = () => {
   const ctx = useContext(ThemeContext);
-
-  if (!ctx) throw new Error("useTheme must be used inside ThemeProvider");
-
+  if (!ctx) {
+    throw new Error("useTheme must be used inside ThemeProvider");
+  }
   return ctx;
 };
