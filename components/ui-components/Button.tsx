@@ -3,6 +3,7 @@
 
 import { forwardRef, type ButtonHTMLAttributes, ReactNode } from 'react'
 import clsx from 'clsx'
+import FadeLoader from './FadeLoader'
 
 type ButtonVariant = 'filled' | 'outline' | 'text'
 type ButtonSize = 'sm' | 'md' | 'lg'
@@ -113,7 +114,7 @@ const Button = forwardRef<HTMLButtonElement, ButtonProps>(
                 d="M4 12a8 8 0 018-8v8h8a8 8 0 01-16 0z"
               />
             </svg>
-            در حال انجام...
+            <FadeLoader />
           </>
         ) : (
           children
