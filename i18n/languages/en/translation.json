@@ -1,6 +1,26 @@
 {
   "welcome": "Welcome",
+  "continue_to_your_account": "Sign in to continue",
+  "login_with_google": "Continue with Google",
+  "other_options": "More options",
+  "close_options": "Hide options",
+  "or_login_with": "or continue with",
   "email": "Email",
-  "phone": "Phone",
-  "continue": "Continue"
+  "phone": "Phone number",
+  "continue": "Continue",
+  "continue_as_guest": "Continue as guest",
+  "by_continuing_you_accept": "By continuing, you agree to our",
+  "terms_of_service": "Terms of Service",
+  "and": "and",
+  "privacy_policy": "Privacy Policy",
+  "email_placeholder": "example@domain.com",
+  "phone_placeholder": "0912xxxxxxx",
+  "apple": "Apple",
+  "linkedin": "LinkedIn",
+  "x": "X (Twitter)",
+  "discord": "Discord",
+  "gitlab": "GitLab",
+  "github": "GitHub",
+  "facebook": "Facebook",
+  "microsoft": "Microsoft"
 }

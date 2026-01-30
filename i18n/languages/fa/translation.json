@@ -1,6 +1,26 @@
 {
   "welcome": "خوش آمدید",
+  "continue_to_your_account": "برای ادامه وارد حساب خود شوید",
+  "login_with_google": "ادامه با گوگل",
+  "other_options": "سایر گزینه‌ها",
+  "close_options": "بستن گزینه‌ها",
+  "or_login_with": "یا ادامه با",
   "email": "ایمیل",
-  "phone": "تلفن",
-  "continue": "ادامه"
+  "phone": "شماره موبایل",
+  "continue": "ادامه",
+  "continue_as_guest": "ادامه به عنوان مهمان",
+  "by_continuing_you_accept": "با ادامه دادن، شما موافقت می‌کنید با",
+  "terms_of_service": "شرایط استفاده",
+  "and": "و",
+  "privacy_policy": "حریم خصوصی",
+  "email_placeholder": "example@domain.com",
+  "phone_placeholder": "۰۹۱۲xxxxxxx",
+  "apple": "اپل",
+  "linkedin": "لینکدین",
+  "x": "ایکس (توییتر)",
+  "discord": "دیسکورد",
+  "gitlab": "گیت‌لب",
+  "github": "گیت‌هاب",
+  "facebook": "فیسبوک",
+  "microsoft": "مایکروسافت"
 }
