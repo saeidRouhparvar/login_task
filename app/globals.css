@@ -1,9 +1,0 @@
-@import 'tailwindcss';
-@import '../public/fonts/IRANSansWeb/fonts/_fonts.css';
-
-@custom-variant dark (&:where(.dark, .dark *));
-
-* {
-  font-family: "IRANSans", sans-serif;
-  font-weight: 400;
-}
